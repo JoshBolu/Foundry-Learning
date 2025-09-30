@@ -11,7 +11,8 @@ contract SimpleStorage {
     People[] public people;
     mapping(string => uint256) public nameToFavouriteNumber;
 
-    struct People {
+    struct 
+    People {
         uint256 favoriteNumber;
         string name;
     }
